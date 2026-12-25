@@ -19,6 +19,3 @@ Requires a C++17 compiler.
 
 ## Limitations
 This is a simulation: it does not connect to real chargers, and data is lost when the program closes.
-
-## My contribution
-Research, C++ implementation support and performance analysis.
