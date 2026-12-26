@@ -1,6 +1,6 @@
 # Dynamic EV Charging Slot Assignment System
 
-A menu-driven C++ console simulation that assigns electric vehicles to compatible charging stations by priority. Built as a Data Structures micro project by a team of six.
+A menu-driven C++ console simulation that assigns electric vehicles to compatible charging stations by priority. Built as a Data Structures micro projecT.
 
 ## Features
 - Assigns waiting vehicles by priority, reservation, battery level and departure time
